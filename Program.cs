@@ -143,7 +143,6 @@ namespace HabitCalculator
     else
         Console.WriteLine("Отлично! Вы выполнили норму шагов!");
 }
-
         // СТУДЕНТ 2: Добавьте сюда метод CalculateWater()
         //
         // СТУДЕНТ 3: Добавьте сюда метод CalculatePages()
